@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 350" width="1040" height="350" role="img" aria-labelledby="title desc">
+  <title id="title">Overcurrent protection on the simulated STM32F401RE</title>
+  <desc id="desc">Recorded samples 91 through 131, spaced 100 ms apart. The active fault clears at 10.6 s, the latch clears at 12.1 s and discharge is allowed again at 12.2 s. High means true.</desc>
+  <!-- Source: Intelligent-BMS-Simulator/evidence/arm/regression.csv. Channels: active bit 4, latched bit 4, discharge_allowed. -->
+  <defs>
+    <pattern id="grid" x="270" y="92" width="18" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 17V0H18" stroke="#254044" fill="none" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1040" height="350" rx="18" fill="#0b1c22"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M32 44H45V27H64V44H77" fill="none" stroke="#61f0c4" stroke-width="4"/>
+    <text x="96" y="46" fill="#f1fffc" font-size="29" font-weight="bold">Overcurrent protection</text>
+    <text x="1000" y="44" font-family="Consolas, monospace" text-anchor="end" fill="#91ded0" font-size="19">STM32F401RE  /  RENODE</text>
+    <path d="M32 69H1008" stroke="#315056"/>
+    <rect x="270" y="92" width="720" height="204" fill="url(#grid)"/>
+    <rect x="540" y="92" width="270" height="204" fill="#61f0c4" opacity=".055"/>
+    <g stroke="#547376" stroke-dasharray="4 5"><path d="M360 92V296"/><path d="M540 92V296"/><path d="M810 92V296"/><path d="M828 92V296"/></g>
+  <g fill="#ffb768">
+    <text x="32" y="133" font-size="22" font-weight="600">Fault active</text>
+    <path d="M270 142H288H306H324H342H360V110H378H396H414H432H450H468H486H504H522H540V142H558H576H594H612H630H648H666H684H702H720H738H756H774H792H810H828H846H864H882H900H918H936H954H972H990V142H270Z" opacity=".09"/>
+    <path d="M270 142H288H306H324H342H360V110H378H396H414H432H450H468H486H504H522H540V142H558H576H594H612H630H648H666H684H702H720H738H756H774H792H810H828H846H864H882H900H918H936H954H972H990" fill="none" stroke="#ffb768" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="360" cy="110" r="5"/><circle cx="540" cy="142" r="5"/>
+  </g>
+  <g fill="#61f0c4">
+    <text x="32" y="201" font-size="22" font-weight="600">Fault latched</text>
+    <path d="M270 210H288H306H324H342H360V178H378H396H414H432H450H468H486H504H522H540H558H576H594H612H630H648H666H684H702H720H738H756H774H792H810V210H828H846H864H882H900H918H936H954H972H990V210H270Z" opacity=".09"/>
+    <path d="M270 210H288H306H324H342H360V178H378H396H414H432H450H468H486H504H522H540H558H576H594H612H630H648H666H684H702H720H738H756H774H792H810V210H828H846H864H882H900H918H936H954H972H990" fill="none" stroke="#61f0c4" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="360" cy="178" r="5"/><circle cx="810" cy="210" r="5"/>
+  </g>
+  <g fill="#8dcaff">
+    <text x="32" y="269" font-size="22" font-weight="600">Discharge allowed</text>
+    <path d="M270 246H288H306H324H342H360V278H378H396H414H432H450H468H486H504H522H540H558H576H594H612H630H648H666H684H702H720H738H756H774H792H810H828V246H846H864H882H900H918H936H954H972H990V278H270Z" opacity=".09"/>
+    <path d="M270 246H288H306H324H342H360V278H378H396H414H432H450H468H486H504H522H540H558H576H594H612H630H648H666H684H702H720H738H756H774H792H810H828V246H846H864H882H900H918H936H954H972H990" fill="none" stroke="#8dcaff" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="360" cy="278" r="5"/><circle cx="828" cy="246" r="5"/>
+  </g>
+    <g font-family="Consolas, monospace" font-size="19" fill="#c4d9dc">
+      <text x="32" y="326">100 ms / sample</text>
+      <text x="360" y="326" text-anchor="middle">9.6 s</text>
+      <text x="540" y="326" text-anchor="middle">10.6 s</text>
+      <text x="803" y="326" text-anchor="end">12.1 s</text>
+      <text x="835" y="326">12.2 s</text>
+      <path d="M810 296l-10 10M828 296l10 10" stroke="#91a5ac" fill="none"/>
+    </g>
+  </g>
+</svg>
