@@ -55,7 +55,7 @@ I wired four sensors to measure temperature, water level, soil moisture and ligh
 
 **Tech** — Arduino · ESP32 · Arduino IDE · ThingSpeak · Blynk IoT
 
-### 🤖 Joystick-Controlled Robotic Arm
+### 🤖 [Joystick-Controlled Robotic Arm](https://github.com/mylavenkatasivaji25-pixel/Joystick-Controlled-Robotic-Arm)
 
 I programmed two dual-axis joysticks to control four servos. I mapped each joystick axis to a separate movement and set different travel limits for the base, shoulder, elbow and gripper.
 
