@@ -57,9 +57,9 @@ I wired four sensors to measure temperature, water level, soil moisture and ligh
 
 ### 🤖 [Joystick-Controlled Robotic Arm](https://github.com/mylavenkatasivaji25-pixel/Joystick-Controlled-Robotic-Arm)
 
-I programmed two dual-axis joysticks to control four servos. I mapped each joystick axis to a separate movement and set different travel limits for the base, shoulder, elbow and gripper.
+I programmed an [Arduino Uno](https://github.com/mylavenkatasivaji25-pixel/Joystick-Controlled-Robotic-Arm/blob/main/RoboticArm/RoboticArm.ino) to control four servos with two joysticks. One stick rotates the base and moves the shoulder. The other moves the elbow and opens or closes the gripper. The sketch passed [4,096 simulated input tests](https://github.com/mylavenkatasivaji25-pixel/Joystick-Controlled-Robotic-Arm#host-tests) on Windows.
 
-**Tech** — C++ · Arduino Uno · ADC · Servo motors
+**Tech** — C++ · Arduino Uno · 10-bit ADC · Servo library · [Wiring diagram](https://github.com/mylavenkatasivaji25-pixel/Joystick-Controlled-Robotic-Arm/blob/main/docs/control-map.svg)
 
 ---
 
